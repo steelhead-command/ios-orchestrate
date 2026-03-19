@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ios-orchestrator": {
+      "command": "uv",
+      "args": ["run", "--script", "${CLAUDE_PLUGIN_ROOT}/mcp-server/server.py"]
+    }
+  }
+}

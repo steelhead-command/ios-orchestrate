@@ -1,0 +1,7 @@
+{
+  "name": "sdk-ios-orchestrate",
+  "description": "Enhanced iOS orchestrator with deterministic MCP-powered bookkeeping for review gates, memory writes, pipeline tracking, and checkpoint/resume.",
+  "version": "1.0.0",
+  "author": { "name": "Luke Stanley" },
+  "license": "MIT"
+}
